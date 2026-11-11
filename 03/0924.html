@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var A = 1 ;
+        let B = 5 ;
+        let C = 6 ;
+
+        var D = B * B - 4 * A * C ;
+        
+        if( D == 0 ){
+            // Yes.
+            var X = - ( B * B ) / ( 2 * A ) ;
+            document.write( "計算結果は" + X + "です" )
+        } else {
+            // No.
+            if ( D < 0 ){
+                document.write( "解なし" );
+            } else {
+                document.write( "解あり" );
+            }
+        }
+    </script>
+    <br>
+    <script>
+        for ( var i = 0 ; i< 10 ; i++ ){
+            document.write( "i; " + i + "<br.")
+        }
+    </script>
+</body>
+</html>
